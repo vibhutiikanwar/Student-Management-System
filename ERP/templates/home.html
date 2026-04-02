@@ -1,0 +1,47 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>ERP System</title>
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+<a href="/">Home</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+<a href="/login/">Login</a>
+</div>
+
+<div class="container">
+
+<h1>Student ERP System</h1>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="name" placeholder="Enter Name">
+
+<input type="email" name="email" placeholder="Enter Email">
+
+<input type="number" name="age" placeholder="Enter Age">
+
+<input type="number" name="roll" placeholder="Enter Roll">
+
+<input type="text" name="address" placeholder="Enter Address">
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
